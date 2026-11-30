@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T18:15:59+00:00",
+  "generatedAt": "2026-11-30T00:44:46+00:00",
   "resorts": {
     "hirafu": {
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.grand-hirafu.jp/snow/status/",
-        "checkedAt": "2026-11-29T18:15:59+00:00",
+        "checkedAt": "2026-11-30T00:44:46+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
             "name": "エースゴンドラ(10人乗り)",
-            "status": "unknown",
-            "label": "本日営業終了"
+            "status": "open",
+            "label": "運行中"
           },
           {
             "name": "キングゴンドラ(8人乗り)",
@@ -26,8 +26,8 @@
           },
           {
             "name": "エース第3クワッド",
-            "status": "unknown",
-            "label": "本日営業終了"
+            "status": "open",
+            "label": "運行中"
           },
           {
             "name": "エース第4ペア",
@@ -59,7 +59,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.grand-hirafu.jp/snow/status/",
-        "checkedAt": "2026-11-29T18:15:59+00:00",
+        "checkedAt": "2026-11-30T00:44:46+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
@@ -109,13 +109,13 @@
           },
           {
             "name": "10. 白樺コース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "11. センターコース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "12. ラージコース",
@@ -179,7 +179,7 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://rusutsu.com/lift-and-trail-status/",
-        "checkedAt": "2026-11-29T18:15:59+00:00",
+        "checkedAt": "2026-11-30T00:44:46+00:00",
         "sourceUpdatedAt": "2026-04-01T23:04:22+00:00",
         "items": [
           {
@@ -277,7 +277,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://rusutsu.com/lift-and-trail-status/",
-        "checkedAt": "2026-11-29T18:15:59+00:00",
+        "checkedAt": "2026-11-30T00:44:46+00:00",
         "sourceUpdatedAt": "2026-04-01T23:04:22+00:00",
         "items": [
           {
@@ -585,146 +585,71 @@
     },
     "kiroro": {
       "lifts": {
-        "state": "unavailable",
-        "sourceUrl": "https://www.kiroro.co.jp/ja/guide_map/",
-        "checkedAt": "2026-11-29T18:15:59+00:00",
-        "sourceUpdatedAt": null,
-        "items": []
-      },
-      "courses": {
         "state": "ok",
         "sourceUrl": "https://www.kiroro.co.jp/ja/guide_map/",
-        "checkedAt": "2026-11-29T18:15:59+00:00",
-        "sourceUpdatedAt": "2026-11-29T16:00+09:00",
+        "checkedAt": "2026-11-30T00:44:46+00:00",
+        "sourceUpdatedAt": "2026-11-30T07:04+09:00",
         "items": [
           {
-            "name": "朝里ダイナミック",
-            "status": "closed",
-            "label": "クローズ"
+            "name": "キロロゴンドラ",
+            "status": "limited",
+            "label": "SUSPENDED"
           },
           {
-            "name": "エキスパートA",
-            "status": "closed",
-            "label": "クローズ"
+            "name": "朝里第２エクスプレス",
+            "status": "limited",
+            "label": "SUSPENDED"
           },
           {
-            "name": "エキスパートB",
-            "status": "closed",
-            "label": "クローズ"
+            "name": "余市第１エクスプレス",
+            "status": "open",
+            "label": "運行中"
           },
           {
-            "name": "朝里パノラマ",
-            "status": "closed",
-            "label": "クローズ"
+            "name": "余市第２リフト",
+            "status": "open",
+            "label": "運行中"
           },
           {
-            "name": "朝里第１-Ａ",
-            "status": "closed",
-            "label": "クローズ"
+            "name": "センターエクスプレス",
+            "status": "limited",
+            "label": "SUSPENDED"
           },
           {
-            "name": "朝里第１-Ｂ",
-            "status": "closed",
-            "label": "クローズ"
+            "name": "長峰第１エクスプレス",
+            "status": "limited",
+            "label": "SUSPENDED"
           },
           {
-            "name": "朝里第２-Ａ",
-            "status": "closed",
-            "label": "クローズ"
+            "name": "長峰第２エクスプレス",
+            "status": "limited",
+            "label": "SUSPENDED"
           },
           {
-            "name": "朝里第２-Ｂ",
-            "status": "closed",
-            "label": "クローズ"
+            "name": "ファミリーリフト",
+            "status": "open",
+            "label": "運行中"
           },
           {
-            "name": "朝里第２-Ｃ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "余市第１-Ａ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "余市第１-Ｂ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "余市第２-Ａ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "余市第２-Ｂ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "センターＡ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "センターＢ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "センターＣ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "長峰第１",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "長峰第２-Ａ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "長峰第２-Ｂ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "長峰第２-Ｃ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "ファミリーコース",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "センターリンク",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "ゲートウェイコース",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "パウダーライド",
-            "status": "closed",
-            "label": "クローズ"
+            "name": "ゲートウェイエクスプレス",
+            "status": "open",
+            "label": "運行中"
           }
         ]
+      },
+      "courses": {
+        "state": "unavailable",
+        "sourceUrl": "https://www.kiroro.co.jp/ja/guide_map/",
+        "checkedAt": "2026-11-30T00:44:46+00:00",
+        "sourceUpdatedAt": null,
+        "items": []
       }
     },
     "marunuma": {
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.marunuma.jp/winter/status/",
-        "checkedAt": "2026-11-29T18:15:59+00:00",
+        "checkedAt": "2026-11-30T00:44:46+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
@@ -772,7 +697,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.marunuma.jp/winter/status/",
-        "checkedAt": "2026-11-29T18:15:59+00:00",
+        "checkedAt": "2026-11-30T00:44:46+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
@@ -872,8 +797,8 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.happo-one.jp/gelande/lift/",
-        "checkedAt": "2026-11-29T18:15:59+00:00",
-        "sourceUpdatedAt": "2026-11-29T14:23+09:00",
+        "checkedAt": "2026-11-30T00:44:46+00:00",
+        "sourceUpdatedAt": "2026-11-30T08:04+09:00",
         "items": [
           {
             "name": "グラートクワッド",
@@ -907,8 +832,8 @@
           },
           {
             "name": "八方尾根ゴンドラリフト「アダム」",
-            "status": "outside",
-            "label": "－"
+            "status": "open",
+            "label": "○"
           },
           {
             "name": "白樺第1ペア",
@@ -922,8 +847,8 @@
           },
           {
             "name": "パノラマペア",
-            "status": "outside",
-            "label": "－"
+            "status": "open",
+            "label": "○"
           },
           {
             "name": "国際第1ペア",
@@ -932,8 +857,8 @@
           },
           {
             "name": "国際第3ペア",
-            "status": "outside",
-            "label": "－"
+            "status": "open",
+            "label": "○"
           },
           {
             "name": "黒菱第2クワッド",
@@ -975,7 +900,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.happo-one.jp/gelande/condition/",
-        "checkedAt": "2026-11-29T18:15:59+00:00",
+        "checkedAt": "2026-11-30T00:44:46+00:00",
         "sourceUpdatedAt": "2026-11-23T07:28+09:00",
         "items": [
           {
@@ -1150,7 +1075,7 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.okuibuki.co.jp/gelande/",
-        "checkedAt": "2026-11-29T18:15:59+00:00",
+        "checkedAt": "2026-11-30T00:44:46+00:00",
         "sourceUpdatedAt": "2026-11-29T17:00+09:00",
         "items": [
           {
@@ -1210,7 +1135,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.okuibuki.co.jp/gelande/",
-        "checkedAt": "2026-11-29T18:15:59+00:00",
+        "checkedAt": "2026-11-30T00:44:46+00:00",
         "sourceUpdatedAt": "2026-11-29T17:00+09:00",
         "items": [
           {
@@ -1292,7 +1217,7 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://charmant-hiuchi.jp/",
-        "checkedAt": "2026-11-29T18:15:59+00:00",
+        "checkedAt": "2026-11-30T00:44:46+00:00",
         "sourceUpdatedAt": "2026-11-07T11:08+09:00",
         "items": [
           {
@@ -1315,7 +1240,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://charmant-hiuchi.jp/",
-        "checkedAt": "2026-11-29T18:15:59+00:00",
+        "checkedAt": "2026-11-30T00:44:46+00:00",
         "sourceUpdatedAt": "2026-11-07T11:08+09:00",
         "items": [
           {
