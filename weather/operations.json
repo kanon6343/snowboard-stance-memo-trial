@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T10:33:36+00:00",
+  "generatedAt": "2026-11-30T23:40:12+00:00",
   "resorts": {
     "hirafu": {
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.grand-hirafu.jp/snow/status/",
-        "checkedAt": "2026-11-30T10:33:36+00:00",
+        "checkedAt": "2026-11-30T23:40:12+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
             "name": "エースゴンドラ(10人乗り)",
-            "status": "unknown",
-            "label": "本日営業終了"
+            "status": "open",
+            "label": "運行中"
           },
           {
             "name": "キングゴンドラ(8人乗り)",
@@ -26,8 +26,8 @@
           },
           {
             "name": "エース第3クワッド",
-            "status": "unknown",
-            "label": "本日営業終了"
+            "status": "open",
+            "label": "運行中"
           },
           {
             "name": "エース第4ペア",
@@ -59,7 +59,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.grand-hirafu.jp/snow/status/",
-        "checkedAt": "2026-11-30T10:33:36+00:00",
+        "checkedAt": "2026-11-30T23:40:12+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
@@ -109,13 +109,13 @@
           },
           {
             "name": "10. 白樺コース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "11. センターコース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "12. ラージコース",
@@ -179,8 +179,8 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://rusutsu.com/lift-and-trail-status/",
-        "checkedAt": "2026-11-30T10:33:36+00:00",
-        "sourceUpdatedAt": "2026-11-30T02:46:20+00:00",
+        "checkedAt": "2026-11-30T23:40:12+00:00",
+        "sourceUpdatedAt": "2026-11-30T22:45:16+00:00",
         "items": [
           {
             "name": "羊蹄ゴンドラ",
@@ -234,8 +234,8 @@
           },
           {
             "name": "イゾラゴンドラ",
-            "status": "closed",
-            "label": "運休/本日営業終了"
+            "status": "limited",
+            "label": "運行待ち"
           },
           {
             "name": "アクロス第1ペアリフト",
@@ -269,16 +269,16 @@
           },
           {
             "name": "イゾラ第5ペアリフト",
-            "status": "closed",
-            "label": "運休/本日営業終了"
+            "status": "limited",
+            "label": "運行待ち"
           }
         ]
       },
       "courses": {
         "state": "ok",
         "sourceUrl": "https://rusutsu.com/lift-and-trail-status/",
-        "checkedAt": "2026-11-30T10:33:36+00:00",
-        "sourceUpdatedAt": "2026-11-30T02:46:20+00:00",
+        "checkedAt": "2026-11-30T23:40:12+00:00",
+        "sourceUpdatedAt": "2026-11-30T22:45:16+00:00",
         "items": [
           {
             "name": "ファミリーコース",
@@ -587,14 +587,14 @@
       "lifts": {
         "state": "unavailable",
         "sourceUrl": "https://www.kiroro.co.jp/ja/guide_map/",
-        "checkedAt": "2026-11-30T10:33:36+00:00",
+        "checkedAt": "2026-11-30T23:40:12+00:00",
         "sourceUpdatedAt": null,
         "items": []
       },
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.kiroro.co.jp/ja/guide_map/",
-        "checkedAt": "2026-11-30T10:33:36+00:00",
+        "checkedAt": "2026-11-30T23:40:12+00:00",
         "sourceUpdatedAt": "2026-11-30T07:04+09:00",
         "items": [
           {
@@ -724,7 +724,7 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.marunuma.jp/winter/status/",
-        "checkedAt": "2026-11-30T10:33:36+00:00",
+        "checkedAt": "2026-11-30T23:40:12+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
@@ -772,7 +772,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.marunuma.jp/winter/status/",
-        "checkedAt": "2026-11-30T10:33:36+00:00",
+        "checkedAt": "2026-11-30T23:40:12+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
@@ -872,8 +872,8 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.happo-one.jp/gelande/lift/",
-        "checkedAt": "2026-11-30T10:33:36+00:00",
-        "sourceUpdatedAt": "2026-11-30T15:37+09:00",
+        "checkedAt": "2026-11-30T23:40:12+00:00",
+        "sourceUpdatedAt": "2026-12-01T07:32+09:00",
         "items": [
           {
             "name": "グラートクワッド",
@@ -907,8 +907,8 @@
           },
           {
             "name": "八方尾根ゴンドラリフト「アダム」",
-            "status": "outside",
-            "label": "－"
+            "status": "closed",
+            "label": "Ｘ"
           },
           {
             "name": "白樺第1ペア",
@@ -922,8 +922,8 @@
           },
           {
             "name": "パノラマペア",
-            "status": "outside",
-            "label": "－"
+            "status": "closed",
+            "label": "Ｘ"
           },
           {
             "name": "国際第1ペア",
@@ -932,8 +932,8 @@
           },
           {
             "name": "国際第3ペア",
-            "status": "outside",
-            "label": "－"
+            "status": "closed",
+            "label": "Ｘ"
           },
           {
             "name": "黒菱第2クワッド",
@@ -975,7 +975,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.happo-one.jp/gelande/condition/",
-        "checkedAt": "2026-11-30T10:33:36+00:00",
+        "checkedAt": "2026-11-30T23:40:12+00:00",
         "sourceUpdatedAt": "2026-11-23T07:28+09:00",
         "items": [
           {
@@ -1150,7 +1150,7 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.okuibuki.co.jp/gelande/",
-        "checkedAt": "2026-11-30T10:33:36+00:00",
+        "checkedAt": "2026-11-30T23:40:12+00:00",
         "sourceUpdatedAt": "2026-11-30T17:00+09:00",
         "items": [
           {
@@ -1210,7 +1210,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.okuibuki.co.jp/gelande/",
-        "checkedAt": "2026-11-30T10:33:36+00:00",
+        "checkedAt": "2026-11-30T23:40:12+00:00",
         "sourceUpdatedAt": "2026-11-30T17:00+09:00",
         "items": [
           {
@@ -1292,7 +1292,7 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://charmant-hiuchi.jp/",
-        "checkedAt": "2026-11-30T10:33:36+00:00",
+        "checkedAt": "2026-11-30T23:40:12+00:00",
         "sourceUpdatedAt": "2026-11-07T11:08+09:00",
         "items": [
           {
@@ -1315,7 +1315,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://charmant-hiuchi.jp/",
-        "checkedAt": "2026-11-30T10:33:36+00:00",
+        "checkedAt": "2026-11-30T23:40:12+00:00",
         "sourceUpdatedAt": "2026-11-07T11:08+09:00",
         "items": [
           {
