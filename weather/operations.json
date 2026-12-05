@@ -1,23 +1,23 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T17:26:00+00:00",
+  "generatedAt": "2026-12-05T00:09:37+00:00",
   "resorts": {
     "hirafu": {
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.grand-hirafu.jp/snow/status/",
-        "checkedAt": "2026-12-04T17:26:00+00:00",
+        "checkedAt": "2026-12-05T00:09:37+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
             "name": "エースゴンドラ(10人乗り)",
-            "status": "unknown",
-            "label": "本日営業終了"
+            "status": "limited",
+            "label": "減速運転"
           },
           {
             "name": "キングゴンドラ(8人乗り)",
-            "status": "closed",
-            "label": "運休/閉鎖中"
+            "status": "open",
+            "label": "運行中"
           },
           {
             "name": "エースファミリークワッド",
@@ -26,8 +26,8 @@
           },
           {
             "name": "エース第3クワッド",
-            "status": "unknown",
-            "label": "本日営業終了"
+            "status": "open",
+            "label": "運行中"
           },
           {
             "name": "エース第4ペア",
@@ -36,8 +36,8 @@
           },
           {
             "name": "キング第３シックス",
-            "status": "closed",
-            "label": "運休/閉鎖中"
+            "status": "open",
+            "label": "運行中"
           },
           {
             "name": "キング第４シングル",
@@ -46,20 +46,20 @@
           },
           {
             "name": "キングホリデーペア",
-            "status": "closed",
-            "label": "運休/閉鎖中"
+            "status": "open",
+            "label": "運行中"
           },
           {
             "name": "スインギングモンキー",
-            "status": "closed",
-            "label": "運休/閉鎖中"
+            "status": "open",
+            "label": "運行中"
           }
         ]
       },
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.grand-hirafu.jp/snow/status/",
-        "checkedAt": "2026-12-04T17:26:00+00:00",
+        "checkedAt": "2026-12-05T00:09:37+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
@@ -74,8 +74,8 @@
           },
           {
             "name": "3. アルペンコース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "4. キング・エース連絡通路",
@@ -94,13 +94,13 @@
           },
           {
             "name": "7. 初級者迂回路",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "8. グリーンコース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "9. フリココース",
@@ -109,13 +109,13 @@
           },
           {
             "name": "10. 白樺コース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "11. センターコース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "12. ラージコース",
@@ -124,13 +124,13 @@
           },
           {
             "name": "13. 高原コース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "14. 望羊コース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "15. 第2の壁",
@@ -139,8 +139,8 @@
           },
           {
             "name": "16. 国体コース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "17. 粉雪コース",
@@ -149,8 +149,8 @@
           },
           {
             "name": "18. ホリデーコース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "19. 見晴コース",
@@ -159,13 +159,13 @@
           },
           {
             "name": "20. 林間コース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "21. ジャンボコース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "22. ダイナミックコース",
@@ -179,8 +179,8 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://rusutsu.com/lift-and-trail-status/",
-        "checkedAt": "2026-12-04T17:26:00+00:00",
-        "sourceUpdatedAt": "2026-12-04T07:54:44+00:00",
+        "checkedAt": "2026-12-05T00:09:37+00:00",
+        "sourceUpdatedAt": "2026-12-04T23:59:26+00:00",
         "items": [
           {
             "name": "羊蹄ゴンドラ",
@@ -189,8 +189,8 @@
           },
           {
             "name": "ウエスト第1クワッド",
-            "status": "limited",
-            "label": "運行待ち"
+            "status": "open",
+            "label": "運転中"
           },
           {
             "name": "ウエスト第2クワッド",
@@ -277,8 +277,8 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://rusutsu.com/lift-and-trail-status/",
-        "checkedAt": "2026-12-04T17:26:00+00:00",
-        "sourceUpdatedAt": "2026-12-04T07:54:44+00:00",
+        "checkedAt": "2026-12-05T00:09:37+00:00",
+        "sourceUpdatedAt": "2026-12-04T23:59:26+00:00",
         "items": [
           {
             "name": "ファミリーコース",
@@ -422,8 +422,8 @@
           },
           {
             "name": "イゾラグランコース - 上部",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "イゾラグランコース - 中部",
@@ -462,8 +462,8 @@
           },
           {
             "name": "イゾラ山頂迂回コース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "イゾラグラン迂回コース",
@@ -587,144 +587,23 @@
       "lifts": {
         "state": "unavailable",
         "sourceUrl": "https://www.kiroro.co.jp/ja/guide_map/",
-        "checkedAt": "2026-12-04T17:26:00+00:00",
+        "checkedAt": "2026-12-05T00:09:37+00:00",
         "sourceUpdatedAt": null,
         "items": []
       },
       "courses": {
-        "state": "ok",
+        "state": "unavailable",
         "sourceUrl": "https://www.kiroro.co.jp/ja/guide_map/",
-        "checkedAt": "2026-12-04T17:26:00+00:00",
-        "sourceUpdatedAt": "2026-12-01T15:51+09:00",
-        "items": [
-          {
-            "name": "朝里ダイナミック",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "エキスパートA",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "エキスパートB",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "朝里パノラマ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "朝里第１-Ａ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "朝里第１-Ｂ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "朝里第２-Ａ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "朝里第２-Ｂ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "朝里第２-Ｃ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "余市第１-Ａ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "余市第１-Ｂ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "余市第２-Ａ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "余市第２-Ｂ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "センターＡ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "センターＢ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "センターＣ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "長峰第１",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "長峰第２-Ａ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "長峰第２-Ｂ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "長峰第２-Ｃ",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "ファミリーコース",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "センターリンク",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "ゲートウェイコース",
-            "status": "closed",
-            "label": "クローズ"
-          },
-          {
-            "name": "パウダーライド",
-            "status": "closed",
-            "label": "クローズ"
-          }
-        ]
+        "checkedAt": "2026-12-05T00:09:37+00:00",
+        "sourceUpdatedAt": null,
+        "items": []
       }
     },
     "marunuma": {
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.marunuma.jp/winter/status/",
-        "checkedAt": "2026-12-04T17:26:00+00:00",
+        "checkedAt": "2026-12-05T00:09:37+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
@@ -739,8 +618,8 @@
           },
           {
             "name": "第2ペアリフト",
-            "status": "closed",
-            "label": "×"
+            "status": "open",
+            "label": "◯"
           },
           {
             "name": "第3ペアリフト",
@@ -772,7 +651,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.marunuma.jp/winter/status/",
-        "checkedAt": "2026-12-04T17:26:00+00:00",
+        "checkedAt": "2026-12-05T00:09:37+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
@@ -872,8 +751,8 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.happo-one.jp/gelande/lift/",
-        "checkedAt": "2026-12-04T17:26:00+00:00",
-        "sourceUpdatedAt": "2026-12-04T15:32+09:00",
+        "checkedAt": "2026-12-05T00:09:37+00:00",
+        "sourceUpdatedAt": "2026-12-05T08:35+09:00",
         "items": [
           {
             "name": "グラートクワッド",
@@ -882,8 +761,8 @@
           },
           {
             "name": "アルペンクワッド",
-            "status": "outside",
-            "label": "－"
+            "status": "closed",
+            "label": "Ｘ"
           },
           {
             "name": "兎平ペア",
@@ -907,8 +786,8 @@
           },
           {
             "name": "八方尾根ゴンドラリフト「アダム」",
-            "status": "outside",
-            "label": "－"
+            "status": "open",
+            "label": "○"
           },
           {
             "name": "白樺第1ペア",
@@ -922,8 +801,8 @@
           },
           {
             "name": "パノラマペア",
-            "status": "outside",
-            "label": "－"
+            "status": "open",
+            "label": "○"
           },
           {
             "name": "国際第1ペア",
@@ -932,13 +811,13 @@
           },
           {
             "name": "国際第3ペア",
-            "status": "outside",
-            "label": "－"
+            "status": "open",
+            "label": "○"
           },
           {
             "name": "黒菱第2クワッド",
-            "status": "outside",
-            "label": "－"
+            "status": "closed",
+            "label": "Ｘ"
           },
           {
             "name": "黒菱第3ペア",
@@ -975,7 +854,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.happo-one.jp/gelande/condition/",
-        "checkedAt": "2026-12-04T17:26:00+00:00",
+        "checkedAt": "2026-12-05T00:09:37+00:00",
         "sourceUpdatedAt": "2026-12-02T11:57+09:00",
         "items": [
           {
@@ -1150,7 +1029,7 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.okuibuki.co.jp/gelande/",
-        "checkedAt": "2026-12-04T17:26:00+00:00",
+        "checkedAt": "2026-12-05T00:09:37+00:00",
         "sourceUpdatedAt": "2026-12-04T17:00+09:00",
         "items": [
           {
@@ -1210,7 +1089,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.okuibuki.co.jp/gelande/",
-        "checkedAt": "2026-12-04T17:26:00+00:00",
+        "checkedAt": "2026-12-05T00:09:37+00:00",
         "sourceUpdatedAt": "2026-12-04T17:00+09:00",
         "items": [
           {
@@ -1292,7 +1171,7 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://charmant-hiuchi.jp/",
-        "checkedAt": "2026-12-04T17:26:00+00:00",
+        "checkedAt": "2026-12-05T00:09:37+00:00",
         "sourceUpdatedAt": "2026-11-07T11:08+09:00",
         "items": [
           {
@@ -1315,7 +1194,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://charmant-hiuchi.jp/",
-        "checkedAt": "2026-12-04T17:26:00+00:00",
+        "checkedAt": "2026-12-05T00:09:37+00:00",
         "sourceUpdatedAt": "2026-11-07T11:08+09:00",
         "items": [
           {
