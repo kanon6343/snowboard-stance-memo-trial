@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T08:25:43+00:00",
+  "generatedAt": "2026-12-13T00:31:02+00:00",
   "resorts": {
     "hirafu": {
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.grand-hirafu.jp/snow/status/",
-        "checkedAt": "2026-12-12T08:25:43+00:00",
+        "checkedAt": "2026-12-13T00:31:02+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
@@ -26,8 +26,8 @@
           },
           {
             "name": "エース第3クワッド",
-            "status": "unknown",
-            "label": "本日営業終了"
+            "status": "open",
+            "label": "運行中"
           },
           {
             "name": "エース第4ペア",
@@ -37,7 +37,7 @@
           {
             "name": "キング第３シックス",
             "status": "unknown",
-            "label": "本日営業終了"
+            "label": "待機調整中"
           },
           {
             "name": "キング第４シングル",
@@ -51,15 +51,15 @@
           },
           {
             "name": "スインギングモンキー",
-            "status": "unknown",
-            "label": "本日営業終了"
+            "status": "open",
+            "label": "運行中"
           }
         ]
       },
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.grand-hirafu.jp/snow/status/",
-        "checkedAt": "2026-12-12T08:25:43+00:00",
+        "checkedAt": "2026-12-13T00:31:02+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
@@ -74,8 +74,8 @@
           },
           {
             "name": "3. アルペンコース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "4. キング・エース連絡通路",
@@ -94,8 +94,8 @@
           },
           {
             "name": "7. 初級者迂回路",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "8. グリーンコース",
@@ -109,13 +109,13 @@
           },
           {
             "name": "10. 白樺コース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "11. センターコース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "12. ラージコース",
@@ -124,23 +124,23 @@
           },
           {
             "name": "13. 高原コース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "14. 望羊コース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "15. 第2の壁",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "16. 国体コース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "17. 粉雪コース",
@@ -149,8 +149,8 @@
           },
           {
             "name": "18. ホリデーコース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "19. 見晴コース",
@@ -159,13 +159,13 @@
           },
           {
             "name": "20. 林間コース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "21. ジャンボコース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "22. ダイナミックコース",
@@ -179,8 +179,8 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://rusutsu.com/lift-and-trail-status/",
-        "checkedAt": "2026-12-12T08:25:43+00:00",
-        "sourceUpdatedAt": "2026-12-12T08:02:41+00:00",
+        "checkedAt": "2026-12-13T00:31:02+00:00",
+        "sourceUpdatedAt": "2026-12-13T00:25:34+00:00",
         "items": [
           {
             "name": "羊蹄ゴンドラ",
@@ -189,8 +189,8 @@
           },
           {
             "name": "ウエスト第1クワッド",
-            "status": "closed",
-            "label": "運休/本日営業終了"
+            "status": "open",
+            "label": "運転中"
           },
           {
             "name": "ウエスト第2クワッド",
@@ -204,8 +204,8 @@
           },
           {
             "name": "イーストゴンドラ1号線",
-            "status": "limited",
-            "label": "運行待ち"
+            "status": "open",
+            "label": "運転中"
           },
           {
             "name": "イーストゴンドラ2号線",
@@ -214,13 +214,13 @@
           },
           {
             "name": "イーストクワッド",
-            "status": "limited",
-            "label": "運行待ち"
+            "status": "open",
+            "label": "運転中"
           },
           {
             "name": "イースト第1ペアリフト",
-            "status": "limited",
-            "label": "運行待ち"
+            "status": "open",
+            "label": "運転中"
           },
           {
             "name": "イースト第2ペアリフト",
@@ -229,8 +229,8 @@
           },
           {
             "name": "タワーペアリフト",
-            "status": "limited",
-            "label": "運行待ち"
+            "status": "open",
+            "label": "運転中"
           },
           {
             "name": "イゾラゴンドラ",
@@ -244,23 +244,23 @@
           },
           {
             "name": "アクロス第2ペアリフト",
-            "status": "limited",
-            "label": "運行待ち"
+            "status": "open",
+            "label": "運転中"
           },
           {
             "name": "イゾラ第1クワッド",
-            "status": "limited",
-            "label": "運行待ち"
+            "status": "open",
+            "label": "運転中"
           },
           {
             "name": "イゾラ第2クワッド",
-            "status": "limited",
-            "label": "運行待ち"
+            "status": "open",
+            "label": "運転中"
           },
           {
             "name": "イゾラ第3クワッド",
-            "status": "limited",
-            "label": "運行待ち"
+            "status": "open",
+            "label": "運転中"
           },
           {
             "name": "イゾラ第4超高速クワッド",
@@ -277,13 +277,13 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://rusutsu.com/lift-and-trail-status/",
-        "checkedAt": "2026-12-12T08:25:43+00:00",
-        "sourceUpdatedAt": "2026-12-12T08:02:41+00:00",
+        "checkedAt": "2026-12-13T00:31:02+00:00",
+        "sourceUpdatedAt": "2026-12-13T00:25:34+00:00",
         "items": [
           {
             "name": "ファミリーコース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "ホワイトラバーコース",
@@ -502,8 +502,8 @@
           },
           {
             "name": "ヘブンリーキャニオンコース",
-            "status": "closed",
-            "label": "クローズ"
+            "status": "unknown",
+            "label": "オープン"
           },
           {
             "name": "ヘブンリースピリットコース",
@@ -562,8 +562,8 @@
           },
           {
             "name": "イーストMt. 駐車場",
-            "status": "unknown",
-            "label": "一部規制あり"
+            "status": "closed",
+            "label": "クローズ"
           },
           {
             "name": "山頂散策コース",
@@ -587,14 +587,14 @@
       "lifts": {
         "state": "unavailable",
         "sourceUrl": "https://www.kiroro.co.jp/ja/guide_map/",
-        "checkedAt": "2026-12-12T08:25:43+00:00",
+        "checkedAt": "2026-12-13T00:31:02+00:00",
         "sourceUpdatedAt": null,
         "items": []
       },
       "courses": {
         "state": "unavailable",
         "sourceUrl": "https://www.kiroro.co.jp/ja/guide_map/",
-        "checkedAt": "2026-12-12T08:25:43+00:00",
+        "checkedAt": "2026-12-13T00:31:02+00:00",
         "sourceUpdatedAt": null,
         "items": []
       }
@@ -603,7 +603,7 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.marunuma.jp/winter/status/",
-        "checkedAt": "2026-12-12T08:25:43+00:00",
+        "checkedAt": "2026-12-13T00:31:02+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
@@ -651,7 +651,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.marunuma.jp/winter/status/",
-        "checkedAt": "2026-12-12T08:25:43+00:00",
+        "checkedAt": "2026-12-13T00:31:02+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
@@ -751,7 +751,7 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.happo-one.jp/gelande/lift/",
-        "checkedAt": "2026-12-12T08:25:43+00:00",
+        "checkedAt": "2026-12-13T00:31:02+00:00",
         "sourceUpdatedAt": "2026-12-12T08:08+09:00",
         "items": [
           {
@@ -854,7 +854,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.happo-one.jp/gelande/condition/",
-        "checkedAt": "2026-12-12T08:25:43+00:00",
+        "checkedAt": "2026-12-13T00:31:02+00:00",
         "sourceUpdatedAt": "2026-12-11T13:20+09:00",
         "items": [
           {
@@ -1029,7 +1029,7 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.okuibuki.co.jp/gelande/",
-        "checkedAt": "2026-12-12T08:25:43+00:00",
+        "checkedAt": "2026-12-13T00:31:02+00:00",
         "sourceUpdatedAt": "2026-12-12T17:00+09:00",
         "items": [
           {
@@ -1089,7 +1089,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.okuibuki.co.jp/gelande/",
-        "checkedAt": "2026-12-12T08:25:43+00:00",
+        "checkedAt": "2026-12-13T00:31:02+00:00",
         "sourceUpdatedAt": "2026-12-12T17:00+09:00",
         "items": [
           {
@@ -1171,7 +1171,7 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://charmant-hiuchi.jp/",
-        "checkedAt": "2026-12-12T08:25:43+00:00",
+        "checkedAt": "2026-12-13T00:31:02+00:00",
         "sourceUpdatedAt": "2026-11-07T11:08+09:00",
         "items": [
           {
@@ -1194,7 +1194,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://charmant-hiuchi.jp/",
-        "checkedAt": "2026-12-12T08:25:43+00:00",
+        "checkedAt": "2026-12-13T00:31:02+00:00",
         "sourceUpdatedAt": "2026-11-07T11:08+09:00",
         "items": [
           {
