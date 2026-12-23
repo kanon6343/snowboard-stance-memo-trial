@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T14:18:23+00:00",
+  "generatedAt": "2026-12-23T20:09:53+00:00",
   "resorts": {
     "hirafu": {
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.grand-hirafu.jp/snow/status/",
-        "checkedAt": "2026-12-23T14:18:23+00:00",
+        "checkedAt": "2026-12-23T20:09:53+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
@@ -59,7 +59,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.grand-hirafu.jp/snow/status/",
-        "checkedAt": "2026-12-23T14:18:23+00:00",
+        "checkedAt": "2026-12-23T20:09:53+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
@@ -179,7 +179,7 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://rusutsu.com/lift-and-trail-status/",
-        "checkedAt": "2026-12-23T14:18:23+00:00",
+        "checkedAt": "2026-12-23T20:09:53+00:00",
         "sourceUpdatedAt": "2026-12-23T10:53:41+00:00",
         "items": [
           {
@@ -277,7 +277,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://rusutsu.com/lift-and-trail-status/",
-        "checkedAt": "2026-12-23T14:18:23+00:00",
+        "checkedAt": "2026-12-23T20:09:53+00:00",
         "sourceUpdatedAt": "2026-12-23T10:53:41+00:00",
         "items": [
           {
@@ -587,14 +587,14 @@
       "lifts": {
         "state": "unavailable",
         "sourceUrl": "https://www.kiroro.co.jp/ja/guide_map/",
-        "checkedAt": "2026-12-23T14:18:23+00:00",
+        "checkedAt": "2026-12-23T20:09:53+00:00",
         "sourceUpdatedAt": null,
         "items": []
       },
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.kiroro.co.jp/ja/guide_map/",
-        "checkedAt": "2026-12-23T14:18:23+00:00",
+        "checkedAt": "2026-12-23T20:09:53+00:00",
         "sourceUpdatedAt": "2026-12-23T14:14+09:00",
         "items": [
           {
@@ -724,7 +724,7 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.marunuma.jp/winter/status/",
-        "checkedAt": "2026-12-23T14:18:23+00:00",
+        "checkedAt": "2026-12-23T20:09:53+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
@@ -772,7 +772,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.marunuma.jp/winter/status/",
-        "checkedAt": "2026-12-23T14:18:23+00:00",
+        "checkedAt": "2026-12-23T20:09:53+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
@@ -872,14 +872,14 @@
       "lifts": {
         "state": "unavailable",
         "sourceUrl": "https://www.happo-one.jp/gelande/lift/",
-        "checkedAt": "2026-12-23T14:18:23+00:00",
+        "checkedAt": "2026-12-23T20:09:53+00:00",
         "sourceUpdatedAt": null,
         "items": []
       },
       "courses": {
         "state": "unavailable",
         "sourceUrl": "https://www.happo-one.jp/gelande/condition/",
-        "checkedAt": "2026-12-23T14:18:23+00:00",
+        "checkedAt": "2026-12-23T20:09:53+00:00",
         "sourceUpdatedAt": null,
         "items": []
       }
@@ -888,7 +888,7 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.okuibuki.co.jp/gelande/",
-        "checkedAt": "2026-12-23T14:18:23+00:00",
+        "checkedAt": "2026-12-23T20:09:53+00:00",
         "sourceUpdatedAt": "2026-12-23T17:00+09:00",
         "items": [
           {
@@ -948,7 +948,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.okuibuki.co.jp/gelande/",
-        "checkedAt": "2026-12-23T14:18:23+00:00",
+        "checkedAt": "2026-12-23T20:09:53+00:00",
         "sourceUpdatedAt": "2026-12-23T17:00+09:00",
         "items": [
           {
@@ -1030,7 +1030,7 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://charmant-hiuchi.jp/",
-        "checkedAt": "2026-12-23T14:18:23+00:00",
+        "checkedAt": "2026-12-23T20:09:53+00:00",
         "sourceUpdatedAt": "2026-12-16T14:53+09:00",
         "items": [
           {
@@ -1053,7 +1053,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://charmant-hiuchi.jp/",
-        "checkedAt": "2026-12-23T14:18:23+00:00",
+        "checkedAt": "2026-12-23T20:09:53+00:00",
         "sourceUpdatedAt": "2026-12-16T14:53+09:00",
         "items": [
           {
