@@ -1,33 +1,33 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T19:07:15+00:00",
+  "generatedAt": "2026-12-27T23:14:02+00:00",
   "resorts": {
     "hirafu": {
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.grand-hirafu.jp/snow/status/",
-        "checkedAt": "2026-12-27T19:07:15+00:00",
+        "checkedAt": "2026-12-27T23:14:02+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
             "name": "エースゴンドラ(10人乗り)",
-            "status": "unknown",
-            "label": "本日営業終了"
+            "status": "limited",
+            "label": "運行待ち"
           },
           {
             "name": "キングゴンドラ(8人乗り)",
-            "status": "unknown",
-            "label": "本日営業終了"
+            "status": "limited",
+            "label": "運行待ち"
           },
           {
             "name": "エースファミリークワッド",
-            "status": "unknown",
-            "label": "本日営業終了"
+            "status": "limited",
+            "label": "運行待ち"
           },
           {
             "name": "エース第3クワッド",
-            "status": "unknown",
-            "label": "本日営業終了"
+            "status": "limited",
+            "label": "運行待ち"
           },
           {
             "name": "エース第4ペア",
@@ -36,8 +36,8 @@
           },
           {
             "name": "キング第３シックス",
-            "status": "unknown",
-            "label": "本日営業終了"
+            "status": "limited",
+            "label": "運行待ち"
           },
           {
             "name": "キング第４シングル",
@@ -46,20 +46,20 @@
           },
           {
             "name": "キングホリデーペア",
-            "status": "unknown",
-            "label": "本日営業終了"
+            "status": "limited",
+            "label": "運行待ち"
           },
           {
             "name": "スインギングモンキー",
-            "status": "unknown",
-            "label": "本日営業終了"
+            "status": "limited",
+            "label": "運行待ち"
           }
         ]
       },
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.grand-hirafu.jp/snow/status/",
-        "checkedAt": "2026-12-27T19:07:15+00:00",
+        "checkedAt": "2026-12-27T23:14:02+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
@@ -179,8 +179,8 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://rusutsu.com/lift-and-trail-status/",
-        "checkedAt": "2026-12-27T19:07:15+00:00",
-        "sourceUpdatedAt": "2026-12-27T11:09:13+00:00",
+        "checkedAt": "2026-12-27T23:14:02+00:00",
+        "sourceUpdatedAt": "2026-12-27T22:46:03+00:00",
         "items": [
           {
             "name": "羊蹄ゴンドラ",
@@ -277,8 +277,8 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://rusutsu.com/lift-and-trail-status/",
-        "checkedAt": "2026-12-27T19:07:15+00:00",
-        "sourceUpdatedAt": "2026-12-27T11:09:13+00:00",
+        "checkedAt": "2026-12-27T23:14:02+00:00",
+        "sourceUpdatedAt": "2026-12-27T22:46:03+00:00",
         "items": [
           {
             "name": "ファミリーコース",
@@ -585,17 +585,63 @@
     },
     "kiroro": {
       "lifts": {
-        "state": "unavailable",
+        "state": "ok",
         "sourceUrl": "https://www.kiroro.co.jp/ja/guide_map/",
-        "checkedAt": "2026-12-27T19:07:15+00:00",
-        "sourceUpdatedAt": null,
-        "items": []
+        "checkedAt": "2026-12-27T23:14:02+00:00",
+        "sourceUpdatedAt": "2026-12-28T07:04+09:00",
+        "items": [
+          {
+            "name": "キロロゴンドラ",
+            "status": "limited",
+            "label": "運行待ち"
+          },
+          {
+            "name": "朝里第２エクスプレス",
+            "status": "limited",
+            "label": "運行待ち"
+          },
+          {
+            "name": "余市第１エクスプレス",
+            "status": "limited",
+            "label": "運行待ち"
+          },
+          {
+            "name": "余市第２リフト",
+            "status": "limited",
+            "label": "運行待ち"
+          },
+          {
+            "name": "センターエクスプレス",
+            "status": "limited",
+            "label": "運行待ち"
+          },
+          {
+            "name": "長峰第１エクスプレス",
+            "status": "limited",
+            "label": "運行待ち"
+          },
+          {
+            "name": "長峰第２エクスプレス",
+            "status": "limited",
+            "label": "運行待ち"
+          },
+          {
+            "name": "ファミリーリフト",
+            "status": "limited",
+            "label": "運行待ち"
+          },
+          {
+            "name": "ゲートウェイエクスプレス",
+            "status": "limited",
+            "label": "運行待ち"
+          }
+        ]
       },
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.kiroro.co.jp/ja/guide_map/",
-        "checkedAt": "2026-12-27T19:07:15+00:00",
-        "sourceUpdatedAt": "2026-12-27T16:58+09:00",
+        "checkedAt": "2026-12-27T23:14:02+00:00",
+        "sourceUpdatedAt": "2026-12-28T07:04+09:00",
         "items": [
           {
             "name": "朝里ダイナミック",
@@ -724,7 +770,7 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.marunuma.jp/winter/status/",
-        "checkedAt": "2026-12-27T19:07:15+00:00",
+        "checkedAt": "2026-12-27T23:14:02+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
@@ -744,8 +790,8 @@
           },
           {
             "name": "第3ペアリフト",
-            "status": "closed",
-            "label": "×"
+            "status": "open",
+            "label": "◯"
           },
           {
             "name": "第4スーパーツインリフト",
@@ -772,7 +818,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.marunuma.jp/winter/status/",
-        "checkedAt": "2026-12-27T19:07:15+00:00",
+        "checkedAt": "2026-12-27T23:14:02+00:00",
         "sourceUpdatedAt": null,
         "items": [
           {
@@ -797,8 +843,8 @@
           },
           {
             "name": "ローズ",
-            "status": "closed",
-            "label": "×"
+            "status": "open",
+            "label": "◯"
           },
           {
             "name": "グリーン",
@@ -872,14 +918,14 @@
       "lifts": {
         "state": "unavailable",
         "sourceUrl": "https://www.happo-one.jp/gelande/lift/",
-        "checkedAt": "2026-12-27T19:07:15+00:00",
+        "checkedAt": "2026-12-27T23:14:02+00:00",
         "sourceUpdatedAt": null,
         "items": []
       },
       "courses": {
         "state": "unavailable",
         "sourceUrl": "https://www.happo-one.jp/gelande/condition/",
-        "checkedAt": "2026-12-27T19:07:15+00:00",
+        "checkedAt": "2026-12-27T23:14:02+00:00",
         "sourceUpdatedAt": null,
         "items": []
       }
@@ -888,7 +934,7 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://www.okuibuki.co.jp/gelande/",
-        "checkedAt": "2026-12-27T19:07:15+00:00",
+        "checkedAt": "2026-12-27T23:14:02+00:00",
         "sourceUpdatedAt": "2026-12-27T17:00+09:00",
         "items": [
           {
@@ -948,7 +994,7 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://www.okuibuki.co.jp/gelande/",
-        "checkedAt": "2026-12-27T19:07:15+00:00",
+        "checkedAt": "2026-12-27T23:14:02+00:00",
         "sourceUpdatedAt": "2026-12-27T17:00+09:00",
         "items": [
           {
@@ -1030,8 +1076,8 @@
       "lifts": {
         "state": "ok",
         "sourceUrl": "https://charmant-hiuchi.jp/",
-        "checkedAt": "2026-12-27T19:07:15+00:00",
-        "sourceUpdatedAt": "2026-12-27T09:34+09:00",
+        "checkedAt": "2026-12-27T23:14:02+00:00",
+        "sourceUpdatedAt": "2026-12-28T08:04+09:00",
         "items": [
           {
             "name": "第一クワッドリフト",
@@ -1053,8 +1099,8 @@
       "courses": {
         "state": "ok",
         "sourceUrl": "https://charmant-hiuchi.jp/",
-        "checkedAt": "2026-12-27T19:07:15+00:00",
-        "sourceUpdatedAt": "2026-12-27T09:34+09:00",
+        "checkedAt": "2026-12-27T23:14:02+00:00",
+        "sourceUpdatedAt": "2026-12-28T08:04+09:00",
         "items": [
           {
             "name": "スノーマン",
