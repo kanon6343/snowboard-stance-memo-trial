@@ -1,7 +1,7 @@
 /* Release shell: bump RELEASE and every versioned index.html asset together. */
-const RELEASE = '1108';
-const APP_VERSION = '2.13.2';
-const RELEASE_NOTES = ["予報を追加取得しても表示中のデータを保持し、一覧の順番が動かないようにしました。", "比較へ追加したスキー場の予報を自動取得し、別のエリアの比較設定も復元します。", "全国の初回取得を地方へ分散し、おすすめに取得済み地点数を表示します。"];
+const RELEASE = '1109';
+const APP_VERSION = '2.13.3';
+const RELEASE_NOTES = ["表示されるバージョンと更新履歴を実際の試作版に揃えました。","画面とオフラインキャッシュの更新番号を統一しました。","記録データや正式版・Claude版の動作は変更していません。"];
 const BASE = new URL('./', self.registration.scope);
 const CACHE_PREFIX = `snowboard-stance-haru-detail:${BASE.href}:`;
 const CACHE_NAME = `${CACHE_PREFIX}${RELEASE}`;
